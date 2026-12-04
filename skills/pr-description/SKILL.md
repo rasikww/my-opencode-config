@@ -50,7 +50,7 @@ Skip this step for frontend-only PRs.
 3. List the Bruno `dms` collection with `bruno-mcp_list_requests` (collection path: `D:/Files/DBox/OneDrive/Documents/bruno/dms`).
 4. For each new or changed endpoint in the diff:
    - Check if a matching request exists in the Bruno collection (match by HTTP method and route path).
-   - If missing, create it with `bruno-mcp_create_request`. Use the existing Bruno folder structure. Place the request in the folder that matches the domain (e.g., `document`, `user`, `tenant`).
+   - If missing, create it with `bruno-mcp_write_request` (pass `collectionPath`, `folder`, and `name`). Use the existing Bruno folder structure. Place the request in the folder that matches the domain (e.g., `document`, `user`, `tenant`).
 5. Record the affected endpoints for the API Changes table.
 
 ### Step 4 — Generate PR title
