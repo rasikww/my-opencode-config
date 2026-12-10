@@ -43,6 +43,13 @@
         "type": "local",
         "command": ["D:\\Apps\\Node\\npx.cmd", "-y", "@mag-cie/mcp-microsoft-todo@latest"],
       },
+      "intelipi": {
+        "type": "remote",
+        "url": "https://test.dev.intelipi.plurative.com/mcp",
+        "oauth": {
+          "client_id": "docdepot-codex-or-omp"
+        }
+      },
     },
   },
 }
